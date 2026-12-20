@@ -2,6 +2,7 @@
   "name": "novelin",
   "version": "0.1.0",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Local AI novel writing terminal",
   "type": "module",
   "engines": {
